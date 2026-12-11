@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "SprintWard \u2014 Focus Timer & Site Shield",
+  "version": "1.0.0",
+  "description": "Focus timer with live countdown badge that shields distracting sites only while you're sprinting.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "tabs",
+    "notifications",
+    "offscreen",
+    "idle"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "SprintWard"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

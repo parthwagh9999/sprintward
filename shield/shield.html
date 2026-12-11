@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><title>SprintWard Shield</title>
+  <link rel="stylesheet" href="../popup/popup.css">
+  <style>body{display:grid;place-items:center;min-height:100vh;padding:20px}.box{max-width:460px;width:100%;text-align:center;padding:32px;gap:14px}</style>
+</head>
+<body>
+  <div class="card col box">
+    <span class="pill" id="shieldPill" style="margin:0 auto">SprintWard Focus Shield Active</span>
+    <h1 style="margin:4px 0;font-size:24px" id="goalTitle">Stay in your flow!</h1>
+    <div class="tabular" style="font-size:40px;font-weight:800;color:var(--primary)" id="leftTime">--:--</div>
+    <p style="margin:0;color:var(--muted)" id="blockedUrl"></p>
+    <div class="row" style="justify-content:center;margin-top:8px">
+      <button class="btn btn-primary" id="backBtn">Back to Work</button>
+      <button class="btn" id="peekBtn">2-Min Emergency Peek</button>
+    </div>
+  </div>
+  <script src="shield.js"></script>
+</body>
+</html>
